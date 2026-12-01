@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josiah Sunday Biography</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #111;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.card {
+    background: #222;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border: 3px solid orange;
+    border-radius: 20px;
+}
+
+h1 {
+    color: orange;
+}
+
+input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    background: orange;
+    color: black;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: darkorange;
+}
+
+img {
+    width: 90%;
+    max-width: 350px;
+    border-radius: 15px;
+    border: 3px solid orange;
+    margin: 15px 0;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+#biography {
+    display: none;
+}
+
+#error {
+    color: red;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+
+<div class="card" id="login">
+
+<h1>WELCOME</h1>
+
+<h2>Josiah Sunday Biography</h2>
+
+<p>Enter your login details to continue.</p>
+
+<input type="text" id="username"
+placeholder="Enter username">
+
+<input type="password" id="password"
+placeholder="Enter password">
+
+<button onclick="login()">LOGIN</button>
+
+<p id="error"></p>
+
+</div>
+
+
+<!-- BIOGRAPHY PAGE -->
+
+<div class="card" id="biography">
+
+<h1>THE BIOGRAPHY OF JOSIAH SUNDAY</h1>
+
+<img src="file_000000008e9081f48f2e47d28b4a573d.png"
+alt="Josiah's picture">
+
+<h2>ABOUT JOSIAH</h2>
+
+<p>
+Josiah Sunday is a very special classmate known
+for his unique personality and unforgettable behaviour.
+He is a professional at doing foolish things and has
+a talent for making people wonder what is going on
+inside his head.
+</p>
+
+<p>
+His hairline is another interesting topic of discussion,
+as it seems to have its own plans and direction.
+</p>
+
+<p>
+Josiah brings unexpected entertainment to the classroom.
+Despite his funny behaviour and questionable decisions,
+he remains one of the unforgettable members of the class.
+</p>
+
+<h2>CONCLUSION</h2>
+
+<p>
+Josiah Sunday is not just a classmate;
+he is a whole comedy show in human form! 😂
+</p>
+
+<h3>THANK YOU FOR READING!</h3>
+
+<button onclick="logout()">LOG OUT</button>
+
+</div>
+
+
+<script>
+
+function login() {
+
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if (user === "blacknowel" &&
+        pass === "password123") {
+
+        document.getElementById("login").style.display = "none";
+
+        document.getElementById("biography").style.display = "block";
+
+    } else {
+
+        document.getElementById("error").innerText =
+        "Wrong username or password!";
+    }
+}
+
+function logout() {
+
+    document.getElementById("biography").style.display = "none";
+
+    document.getElementById("login").style.display = "block";
+
+    document.getElementById("username").value = "";
+    document.getElementById("password").value = "";
+
+}
+
+</script>
+
+</body>
+</html>
